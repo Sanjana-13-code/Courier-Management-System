@@ -1,0 +1,30 @@
+[
+    {
+        "Customer ID": 101,
+        "Name": "Rahul Sharma",
+        "Phone": "9876543210",
+        "Email": "rahul@gmail.com",
+        "Address": "Mira Road"
+    },
+    {
+        "Customer ID": 102,
+        "Name": "Priya Patel",
+        "Phone": "9876543211",
+        "Email": "priya@gmail.com",
+        "Address": "Andheri"
+    },
+    {
+        "Customer ID": 103,
+        "Name": "Amit Verma",
+        "Phone": "9876543212",
+        "Email": "amit@gmail.com",
+        "Address": "Borivali"
+    },
+    {
+        "Customer ID": 104,
+        "Name": "Neha Singh",
+        "Phone": "9876543213",
+        "Email": "neha@gmail.com",
+        "Address": "Thane"
+    }
+]

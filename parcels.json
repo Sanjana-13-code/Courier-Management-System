@@ -1,0 +1,19 @@
+[
+    {
+        "Tracking ID": "TRK481628",
+        "Customer ID": 101,
+        "Sender": "Rahul Sharma",
+        "Receiver": "soham",
+        "Receiver Phone": "9876543210",
+        "Product": "Books",
+        "Weight": 2.0,
+        "Destination": "City",
+        "Bill": 120.0,
+        "Status": "Booked",
+        "OTP": "",
+        "Received By": "",
+        "Booking Date": "22-09-2026 11:12",
+        "Delivery Date": "",
+        "Return Reason": ""
+    }
+]
